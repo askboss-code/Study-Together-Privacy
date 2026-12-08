@@ -2,360 +2,464 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Privacy Policy | Study Together</title>
-  <meta name="description" content="Privacy Policy for Study Together, a productivity and focus application.">
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f5f7fb;
-      color: #263247;
-      line-height: 1.75;
-    }
-
-    header {
-      background: #172b4d;
-      color: white;
-      padding: 48px 20px;
-      text-align: center;
-    }
-
-    header h1 {
-      margin: 0 0 10px;
-      font-size: 34px;
-    }
-
-    header p {
-      margin: 0;
-      color: #d5deed;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 35px auto;
-      padding: 35px;
-      background: white;
-      border-radius: 14px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-    }
-
-    h2 {
-      color: #172b4d;
-      margin-top: 32px;
-      font-size: 21px;
-    }
-
-    a {
-      color: #2563eb;
-      word-break: break-word;
-    }
-
-    .updated {
-      background: #eef3ff;
-      padding: 14px 18px;
-      border-radius: 8px;
-      margin-bottom: 25px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #65738a;
-      font-size: 14px;
-    }
-
-    @media(max-width: 600px) {
-      main {
-        margin: 15px;
-        padding: 22px;
-      }
-
-      header h1 {
-        font-size: 27px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>Privacy Policy | StudyTogether</title>
+<meta name="description" content="Privacy Policy for StudyTogether Android application.">
+<style>
+:root {
+  --bg:#f4f6fb;--card:#fff;--text:#172033;
+  --muted:#64748b;--accent:#6658e8;
+  --border:#e5e9f2;--soft:#f0efff;
+}
+*{box-sizing:border-box}
+body{
+ margin:0;background:var(--bg);color:var(--text);
+ font-family:Inter,system-ui,-apple-system,Arial,sans-serif;
+ line-height:1.75;
+}
+header{
+ background:linear-gradient(135deg,#171d38,#5143b8);
+ color:white;padding:55px 20px;text-align:center;
+}
+header h1{font-size:clamp(30px,5vw,44px);margin:0 0 10px}
+header p{margin:5px;color:#e0e4ff}
+.container{max-width:950px;margin:30px auto;padding:0 18px}
+.card{
+ background:var(--card);border:1px solid var(--border);
+ border-radius:16px;padding:25px;margin-bottom:20px;
+ box-shadow:0 5px 20px rgba(20,30,60,.035);
+}
+h2{font-size:21px;margin:0 0 12px;color:#29265e}
+h3{font-size:17px;margin-bottom:5px}
+p{margin:9px 0}
+ul{padding-left:22px}
+li{margin:6px 0}
+a{color:var(--accent);overflow-wrap:anywhere}
+.muted{color:var(--muted);font-size:14px}
+.notice{background:var(--soft);border-left:4px solid var(--accent);
+ padding:14px 17px;border-radius:8px;margin:15px 0}
+footer{text-align:center;padding:30px;color:var(--muted);font-size:13px}
+.toc a{display:block;text-decoration:none;padding:4px 0}
+.toc a:hover{text-decoration:underline}
+@media(max-width:600px){
+ header{padding:40px 15px}
+ .card{padding:19px}
+}
+</style>
 </head>
-
 <body>
 
 <header>
   <h1>Privacy Policy</h1>
-  <p>Study Together – Focus Together. Grow Together.</p>
+  <p>StudyTogether – Focus Together. Grow Together.</p>
+  <p>Last Updated: December 8, 2026</p>
 </header>
 
-<main>
+<main class="container">
 
-  <div class="updated">
-    <strong>Effective Date:</strong> December 8, 2026<br>
-    <strong>Last Updated:</strong> December 8, 2026
-  </div>
+<section class="card">
+<h2>About This Policy</h2>
+<p>
+StudyTogether ("we", "our", or "us") respects your privacy.
+This Privacy Policy explains how the StudyTogether Android
+application collects, uses, stores, and protects information
+when you use our services.
+</p>
+<p><strong>Developer:</strong> Avinash Kumar</p>
+<p><strong>App Name:</strong> StudyTogether</p>
+<p><strong>Package Name:</strong> com.aistudio.studytogether.kqvmpx</p>
+<p><strong>Contact:</strong>
+<a href="mailto:avinashkumar706191@gmail.com">
+avinashkumar706191@gmail.com</a></p>
+</section>
 
-  <p>
-    Welcome to Study Together. Your privacy is important to us.
-    This Privacy Policy explains how information may be collected,
-    used, stored, and shared when you use the Study Together
-    mobile application and its related services.
-  </p>
+<section class="card toc">
+<h2>Table of Contents</h2>
+<a href="#information">1. Information We Collect</a>
+<a href="#usage">2. How We Use Information</a>
+<a href="#firebase">3. Firebase and Cloud Services</a>
+<a href="#local">4. Local Device Data</a>
+<a href="#permissions">5. Android Permissions</a>
+<a href="#ai">6. AI Features</a>
+<a href="#sharing">7. Data Sharing</a>
+<a href="#payments">8. Subscriptions, Rewards and Payments</a>
+<a href="#security">9. Data Security</a>
+<a href="#retention">10. Data Retention</a>
+<a href="#deletion">11. Account Deletion</a>
+<a href="#children">12. Children's Privacy</a>
+<a href="#thirdparty">13. Third-Party Services</a>
+<a href="#changes">14. Policy Changes</a>
+<a href="#contact">15. Contact Us</a>
+</section>
 
-  <p>
-    By using Study Together, you acknowledge that you have read
-    this Privacy Policy.
-  </p>
+<section class="card" id="information">
+<h2>1. Information We Collect</h2>
+<p>Depending on the features you use, StudyTogether may process:</p>
+<ul>
+<li><strong>Account information:</strong> Firebase user ID, email address, display name and optional profile photo obtained through Google Sign-In.</li>
+<li><strong>Study information:</strong> Focus sessions, study duration, productivity records, group participation, battles, rankings and reward progress.</li>
+<li><strong>App preferences:</strong> Settings, focus configurations, PIN-related security data and user preferences.</li>
+<li><strong>Subscription information:</strong> Free Trial status and related subscription records.</li>
+<li><strong>Technical information:</strong> Information necessary for authentication, cloud synchronization and application functionality.</li>
+</ul>
+<p>
+Guest Focus Mode can be used without creating a Firebase account.
+Information used in Guest Focus Mode is stored locally unless a
+feature explicitly requires an online service.
+</p>
+<div class="notice">
+We do not intentionally collect passwords from your Google account.
+Google authentication is handled through Google's authentication
+and Firebase Authentication services.
+</div>
+</section>
 
-  <h2>1. About Study Together</h2>
+<section class="card" id="usage">
+<h2>2. How We Use Information</h2>
+<p>Information is used to:</p>
+<ul>
+<li>Create and manage user accounts.</li>
+<li>Provide focus timers and productivity tracking.</li>
+<li>Save and synchronize study progress.</li>
+<li>Enable Study Groups, Battles and leaderboards.</li>
+<li>Calculate monthly study reward progress.</li>
+<li>Manage Free Trial status.</li>
+<li>Provide AI-powered study assistance.</li>
+<li>Maintain application security and prevent misuse.</li>
+<li>Respond to support requests and account deletion requests.</li>
+</ul>
+</section>
 
-  <p>
-    Study Together is a productivity and focus application designed
-    to help students and other users manage their screen time,
-    reduce distractions, build productive habits, and improve
-    their study routines.
-  </p>
+<section class="card" id="firebase">
+<h2>3. Firebase and Cloud Services</h2>
+<p>
+StudyTogether uses Google Firebase services for authentication,
+database functionality and AI integration.
+</p>
+<p>Depending on the feature, data may be stored in these Firestore
+collections:
+</p>
+<ul>
+<li><code>users/{uid}</code> – user account and profile information.</li>
+<li>User subcollections – private study and application records.</li>
+<li><code>leaderboard</code> – ranking and productivity information.</li>
+<li><code>study_groups</code> – group information and membership.</li>
+<li><code>debates</code> – debate and battle-related information.</li>
+<li><code>subscriptions</code> – subscription and Free Trial status.</li>
+<li><code>monthly_study_rewards</code> – monthly reward progress.</li>
+<li><code>payments</code> – payment-related records, where applicable.</li>
+<li><code>admin_roles</code>, <code>admin_config</code>,
+<code>public_config</code> and <code>admin_logs</code> –
+administrative and configuration data.</li>
+</ul>
+<p>
+Cloud data is processed and stored by Firebase according to its
+configuration and applicable Google service terms.
+</p>
+</section>
 
-  <h2>2. Information We May Collect</h2>
+<section class="card" id="local">
+<h2>4. Local Device Data</h2>
+<p>
+Some information is stored locally on your Android device using
+Android storage mechanisms, including DataStore,
+SharedPreferences and Room database.
+</p>
+<p>This may include:</p>
+<ul>
+<li>Focus session and Usage Access records.</li>
+<li>App preferences and focus settings.</li>
+<li>Local PIN-related security data.</li>
+<li>Other information required for offline functionality.</li>
+</ul>
+<p>
+UsageStats records and the list of installed launchable applications
+are processed locally for relevant features. We do not routinely
+upload the complete UsageStats history or complete installed-app list
+to our cloud database.
+</p>
+<p>
+The local PIN protection uses salted PBKDF2-HMAC-SHA256
+key derivation and Android Keystore-backed AES-256-GCM protection
+for the PIN verification material.
+</p>
+<p>
+This does not mean that every item stored in Room, DataStore or
+SharedPreferences has separate application-layer encryption.
+</p>
+</section>
 
-  <p>
-    Depending on the features you use, the application may process
-    the following categories of information:
-  </p>
+<section class="card" id="permissions">
+<h2>5. Android Permissions and Accessibility</h2>
 
-  <ul>
-    <li>
-      <strong>Account Information:</strong>
-      Information such as your name, email address, profile
-      information, and authentication identifiers when you
-      create an account or sign in.
-    </li>
+<h3>Usage Access</h3>
+<p>
+If you enable Usage Access, Android allows StudyTogether to
+access app-usage information required for focus tracking and
+productivity features.
+</p>
 
-    <li>
-      <strong>App Usage Information:</strong>
-      Information about application usage, selected blocked
-      applications, and focus activity when you enable the
-      relevant Android permissions and features.
-    </li>
+<h3>Accessibility Service</h3>
+<p>
+StudyTogether may use Android Accessibility Service for
+app-related focus and distraction-management functionality.
+The service listens for window-state changes.
+</p>
+<p>
+The Accessibility Service is configured with
+<code>canRetrieveWindowContent=false</code>.
+It does not retrieve screen content.
+</p>
+<p>We do not use this service to:</p>
+<ul>
+<li>Read messages, passwords or typed keystrokes.</li>
+<li>Capture screenshots or screen recordings.</li>
+<li>Read the contents of websites.</li>
+<li>Monitor private conversations.</li>
+<li>Block websites or Android Settings screens.</li>
+</ul>
 
-    <li>
-      <strong>Focus and Productivity Information:</strong>
-      Focus session duration, completed sessions, productivity
-      statistics, and related activity where these features
-      are used.
-    </li>
+<h3>Device Administrator</h3>
+<p>
+If you enable the Device Administrator feature, Android may
+show a system permission prompt. The current implementation
+does not declare additional device-admin policies that guarantee
+uninstallation protection.
+</p>
 
-    <li>
-      <strong>Parent or Guardian Reports:</strong>
-      If you use a parental reporting feature, relevant
-      productivity or usage information may be made available
-      to the linked parent or guardian according to the
-      feature's settings.
-    </li>
+<h3>Other Permissions</h3>
+<p>
+Additional permissions may be requested when required for
+specific features, such as notifications or internet connectivity.
+You can manage permissions from Android Settings.
+</p>
+</section>
 
-    <li>
-      <strong>Technical Information:</strong>
-      Information required to operate, secure, troubleshoot,
-      and maintain the application may be processed by the
-      application or its service providers.
-    </li>
-  </ul>
+<section class="card" id="ai">
+<h2>6. AI Features and Gemini</h2>
+<p>
+StudyTogether uses Firebase AI Logic to provide AI-powered
+features through supported Gemini models.
+</p>
+<p>
+When you use an AI feature, the text or prompt you submit may
+be sent to the relevant Google AI service for processing.
+</p>
+<p>
+The application applies sanitization to certain information
+before sending prompts, including email addresses,
+10–13 digit phone numbers and URL query tokens.
+</p>
+<p>
+We do not intentionally attach your Firebase UID, account email,
+profile photo, UsageStats history or complete installed-app list
+to these AI prompts.
+</p>
+<div class="notice">
+AI processing is provided through third-party Google services.
+Their processing, retention and data-handling practices are
+also governed by their applicable terms and policies.
+We do not promise zero retention by third-party AI providers.
+</div>
+</section>
 
-  <h2>3. Android Permissions We Use</h2>
+<section class="card" id="sharing">
+<h2>7. Data Sharing</h2>
+<p>
+We do not sell your personal information.
+Information may be processed or shared in the following situations:
+</p>
+<ul>
+<li><strong>Google Firebase:</strong> Authentication, database and application services.</li>
+<li><strong>Google AI services:</strong> Processing prompts when you use AI features.</li>
+<li><strong>Other users:</strong> Information displayed through group participation, battles and leaderboards.</li>
+<li><strong>Legal requirements:</strong> When disclosure is required by applicable law or a valid legal request.</li>
+<li><strong>Security:</strong> When necessary to protect users, the application or its services.</li>
+</ul>
+<p>
+Some information, such as group participation and leaderboard
+records, may be visible to other users as part of the relevant
+application feature.
+</p>
+</section>
 
-  <p>
-    Certain Study Together features require special Android
-    permissions. These permissions are requested for their
-    specific functionality.
-  </p>
+<section class="card" id="payments">
+<h2>8. Subscriptions, Study Rewards and Payment Status</h2>
+<h3>Free Trial</h3>
+<p>
+Signed-in users may activate an in-app Free Trial where available.
+The trial status and related information may be stored in
+Cloud Firestore under the user's subscription record.
+</p>
 
-  <h3>Usage Access Permission</h3>
+<h3>Monthly Study Reward</h3>
+<p>
+StudyTogether provides a monthly study-reward challenge.
+Eligible users can track verified productive focus hours toward
+the 250-hour monthly target.
+Reward progress and related records are stored in Cloud Firestore
+under <code>monthly_study_rewards</code>.
+</p>
 
-  <p>
-    Usage Access may be used to identify application usage
-    activity and help implement app blocking, focus tracking,
-    and productivity features.
-  </p>
+<h3>Payments</h3>
+<p>
+At the time of this policy's last update, StudyTogether does not
+have an active online payment checkout integration.
+Razorpay is not integrated, and paid purchase buttons are
+disabled by default.
+</p>
+<p>
+Payment-related records may exist for application administration
+or tracking purposes. The presence of a payment record does not
+mean that an online payment has been processed.
+</p>
+</section>
 
-  <h3>Accessibility Service</h3>
+<section class="card" id="security">
+<h2>9. Data Security</h2>
+<p>
+We use available platform and service security mechanisms to
+help protect information, including Firebase security features
+and Android security mechanisms.
+</p>
+<p>
+However, no electronic storage or internet transmission method
+can be guaranteed to be completely secure.
+Users should protect their devices and account credentials.
+</p>
+<p>
+Local application storage is not separately encrypted in its
+entirety by an additional application-level encryption layer.
+</p>
+</section>
 
-  <p>
-    The Accessibility Service may be used for user-requested
-    focus and app-blocking functionality, including detecting
-    when selected applications are being accessed and
-    enforcing focus restrictions.
-  </p>
+<section class="card" id="retention">
+<h2>10. Data Retention</h2>
+<p>
+We retain information for as long as necessary to provide
+application functionality, maintain records, resolve disputes,
+meet legal obligations and protect our services.
+</p>
+<p>
+Retention periods may vary depending on the type of information
+and the service involved.
+Third-party services such as Google Firebase may also retain
+data according to their own policies and settings.
+</p>
+</section>
 
-  <p>
-    This permission is not intended to provide a general
-    screen-reading or surveillance service. Its actual
-    operations are limited by the implementation of the
-    enabled features.
-  </p>
+<section class="card" id="deletion">
+<h2>11. Account Deletion</h2>
+<p>
+You can request deletion of your StudyTogether account through
+the application.
+</p>
+<p><strong>In-app path:</strong> Settings → Privacy &amp; Security
+→ Delete Account</p>
+<p>
+The application may require you to reauthenticate before
+processing the deletion request.
+</p>
+<p>Depending on the data associated with your account, deletion
+may include:
+</p>
+<ul>
+<li>Firebase Authentication account.</li>
+<li>User profile document and private user subcollections.</li>
+<li>Leaderboard records.</li>
+<li>Subscription and monthly study-reward records.</li>
+<li>Non-completed payment records.</li>
+<li>Eligible groups or battles where you are the sole member.</li>
+<li>Local application data on the device.</li>
+</ul>
+<p>
+In shared groups or battles, your identity may be replaced with
+"Former Member" where necessary to preserve shared records.
+</p>
+<p>
+Verified successful payment records and immutable administrative
+logs may be retained where required for legitimate operational,
+security or legal purposes.
+</p>
+<div class="notice">
+If cloud deletion cannot be completed because of a network or
+service error, the application may need to retry the operation.
+A deletion request should not be considered fully completed
+until the relevant deletion process has succeeded.
+</div>
+<p>
+For assistance with account deletion, contact:
+<a href="mailto:avinashkumar706191@gmail.com">
+avinashkumar706191@gmail.com</a>
+</p>
+</section>
 
-  <h3>Display Over Other Apps</h3>
+<section class="card" id="children">
+<h2>12. Children's Privacy</h2>
+<p>
+StudyTogether is intended for users who are legally permitted
+to use the application under the laws applicable to them.
+</p>
+<p>
+We do not knowingly seek to collect personal information from
+children in violation of applicable privacy laws.
+The application does not currently provide an in-app age
+verification or verifiable parental-consent system.
+</p>
+<p>
+If you believe a child has provided personal information in
+violation of applicable law, please contact us so that we can
+review the matter.
+</p>
+</section>
 
-  <p>
-    This permission may be used to display focus-related
-    overlays, reminders, floating controls, or app-blocking
-    interfaces when the relevant feature is enabled.
-  </p>
+<section class="card" id="thirdparty">
+<h2>13. Third-Party Services</h2>
+<p>
+StudyTogether depends on third-party services to provide certain
+features. These services have their own privacy policies and
+terms.
+</p>
+<ul>
+<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+<li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a></li>
+<li><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Google AI Terms</a></li>
+</ul>
+</section>
 
-  <p>
-    You can manage these permissions through your Android
-    device settings. Disabling them may affect certain
-    application features.
-  </p>
+<section class="card" id="changes">
+<h2>14. Changes to This Privacy Policy</h2>
+<p>
+We may update this Privacy Policy when application features,
+services or legal requirements change.
+The updated policy will be published with a revised
+"Last Updated" date.
+</p>
+<p>
+We encourage users to review this page periodically.
+</p>
+</section>
 
-  <h2>4. How We Use Information</h2>
-
-  <p>Information may be used to:</p>
-
-  <ul>
-    <li>Create and manage user accounts.</li>
-    <li>Provide focus timers and productivity features.</li>
-    <li>Support selected app-blocking functionality.</li>
-    <li>Display productivity statistics and reports.</li>
-    <li>Enable relevant social, group, or parental features.</li>
-    <li>Maintain application security and prevent misuse.</li>
-    <li>Improve application performance and reliability.</li>
-    <li>Respond to support requests.</li>
-  </ul>
-
-  <h2>5. Third-Party Services</h2>
-
-  <p>
-    Study Together may use third-party services to provide
-    authentication, hosting, database, and other application
-    functionality.
-  </p>
-
-  <p>
-    These may include Google Sign-In and Firebase services,
-    depending on the services enabled in the application.
-    Such providers may process information according to
-    their own privacy policies and terms.
-  </p>
-
-  <ul>
-    <li>
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-        Google Privacy Policy
-      </a>
-    </li>
-    <li>
-      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">
-        Firebase Privacy and Security
-      </a>
-    </li>
-  </ul>
-
-  <h2>6. Sharing of Information</h2>
-
-  <p>
-    We do not sell personal information as a business practice.
-    Information may be processed or shared where necessary to:
-  </p>
-
-  <ul>
-    <li>Provide application features requested by the user.</li>
-    <li>Enable linked parent or guardian reporting features.</li>
-    <li>Work with service providers supporting the application.</li>
-    <li>Meet applicable legal obligations or protect security.</li>
-  </ul>
-
-  <h2>7. Data Security</h2>
-
-  <p>
-    We take reasonable measures intended to protect information
-    against unauthorized access, alteration, disclosure, or
-    destruction. However, no internet-based service or electronic
-    storage method can be guaranteed to be completely secure.
-  </p>
-
-  <h2>8. Data Retention</h2>
-
-  <p>
-    Information is retained for as long as necessary to provide
-    the relevant services, maintain account functionality,
-    comply with legal requirements, and resolve disputes.
-    Retention periods may vary depending on the type of
-    information and the feature being used.
-  </p>
-
-  <h2>9. Account Deletion</h2>
-
-  <p>
-    Users can request deletion of their Study Together account
-    through the account deletion option available in the
-    application, where supported.
-  </p>
-
-  <p>
-    Account deletion may remove or initiate deletion of
-    associated personal information, subject to applicable
-    legal, security, and operational retention requirements.
-    Some information may remain for a limited period where
-    legally required.
-  </p>
-
-  <h2>10. Children's Privacy</h2>
-
-  <p>
-    Study Together is designed for students and general users.
-    We do not knowingly seek to collect personal information
-    from children in violation of applicable laws. Where
-    parental consent is legally required, it must be obtained
-    before collecting the relevant information.
-  </p>
-
-  <h2>11. Your Choices and Rights</h2>
-
-  <p>
-    Depending on applicable law, you may have rights to request
-    access to, correction of, or deletion of your personal
-    information.
-  </p>
-
-  <p>
-    You may also manage Android permissions through your device
-    settings and stop using features that require those
-    permissions.
-  </p>
-
-  <h2>12. Changes to This Privacy Policy</h2>
-
-  <p>
-    We may update this Privacy Policy when application features,
-    services, or legal requirements change. Updated versions
-    will be published on this page with a revised update date.
-  </p>
-
-  <h2>13. Contact Us</h2>
-
-  <p>
-    If you have questions, concerns, or requests related to
-    this Privacy Policy, please contact us:
-  </p>
-
-  <p>
-    <strong>Application:</strong> Study Together<br>
-    <strong>Developer:</strong> Avinash Kumar<br>
-    <strong>Email:</strong>
-    <a href="mailto:avinashkumar706191@gmail.com">
-      avinashkumar706191@gmail.com
-    </a>
-  </p>
-
-</main>
+<section class="card" id="contact">
+<h2>15. Contact Us</h2>
+<p>
+If you have questions, concerns or requests regarding this
+Privacy Policy or your personal information, contact:
+</p>
+<p><strong>Developer:</strong> Avinash Kumar</p>
+<p><strong>Application:</strong> StudyTogether</p>
+<p><strong>Email:</strong>
+<a href="mailto:avinashkumar706191@gmail.com">
+avinashkumar706191@gmail.com</a></p>
+</section>
 
 <footer>
-  © 2026 Study Together. All rights reserved.
+<p>© 2026 StudyTogether. All rights reserved.</p>
+<p>Focus Together. Grow Together.</p>
 </footer>
 
+</main>
 </body>
 </html>
